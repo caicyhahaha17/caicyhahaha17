@@ -1,4 +1,7 @@
 # 👋 你好，我是 [caicyhahaha17]
+<p align="center">
+  <img src="file:///C:/Users/75207/Desktop/11test.png" alt="banner" width="100%">
+</p>
 
 很高兴在这里遇见你！这是一个属于我的技术学习小天地。
 
