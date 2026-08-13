@@ -1,6 +1,6 @@
 # 👋 你好，我是 [caicyhahaha17]
 <p align="center">
-  <img src="https://c-ssl.dtstatic.com/uploads/blog/202204/05/20220405141130_0fb34.thumb.1000_0.jpg" alt="banner" width="100%">
+  <img src="https://c-ssl.dtstatic.com/uploads/blog/202204/05/20220405141130_0fb34.thumb.1000_0.jpg" alt="点击查看呆唯" width="100%">
 </p>
 
 很高兴在这里遇见你！这是一个属于我的技术学习小天地。
