@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 你好，我是 [caicyhahaha17]
 
-<!--
-**caicyhahaha17/caicyhahaha17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+很高兴在这里遇见你！这是一个属于我的技术学习小天地。
 
-Here are some ideas to get you started:
+🌱 **关于我**
+- 一名在校大学生目前正在从零开始学习编程。
+- 🎯 2026年的小目标：掌握一门编程语言，打好计算机基础，并做出第一个属于自己的小项目。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+
+---
+
+<!---->
+![GitHub统计](https://github-readme-stats.vercel.app/api?username=caicyhahaha17&show_icons=true&theme=default)
