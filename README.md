@@ -11,7 +11,7 @@
 
 ## ▶️ 其他
 *  **敬请见证**
-*  <p align="center">
+*这是一只呆唯  <p align="center">
   <img src="https://c-ssl.dtstatic.com/uploads/blog/202204/05/20220405141130_0fb34.thumb.1000_0.jpg" alt="点击查看呆唯" width="100%">
 </p>
 
